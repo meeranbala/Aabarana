@@ -1,0 +1,6 @@
+@Aabarana_HostAddress = http://localhost:5244
+
+GET {{Aabarana_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
